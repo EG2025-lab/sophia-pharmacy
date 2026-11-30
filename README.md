@@ -1,3 +1,15 @@
+## Checkpoint 720 · 2026-11-30
+
+0.7.726-beta passed two targeted staging checks and was verified at 100% in standard staging and restricted beta on matching app and source-service images. The checks covered a combined AIFA and legislation question and retrieval of a primary clinical study report. The environments use separate account stores.
+
+Work since the exceptional 0.7.680 update has extended AIFA leaflet and product-information reading and pack binding, retrieval of the relevant Normattiva article and version, and retrieval of primary clinical studies. Test Luna receipts distinguish references presented, sources read again and passages acquired before Sol. These observations cover the routes tested.
+
+Broader professional assessment at the counter, independent comparison and human clinical validation remain open.
+
+[Stato e trasparenza](https://sophia-pharmacy.enricogiuliano.chatgpt.site/transparency) · [Testing](https://github.com/EG2025-lab/sophia-pharmacy/blob/main/docs/TESTING.md)
+
+---
+
 ## Cumulative update · 22 November 2026
 
 The restricted counter beta serves version 0.7.680-beta. The latest observed standard staging version is 0.7.680-beta. The environments use separate account data. Counter deployment was authorised as an exception, and the functional check for 0.7.680-beta failed. The latest functionally qualified version remains 0.7.655-beta.

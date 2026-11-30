@@ -1,6 +1,6 @@
 # SOPHIA · Testing in development
 
-Updated 22 November 2026. [Visual roadmap in Italian and English](https://sophia-pharmacy.enricogiuliano.chatgpt.site/roadmap#strategia-testing).
+Updated 2026-11-30. [Visual roadmap in Italian and English](https://sophia-pharmacy.enricogiuliano.chatgpt.site/roadmap#strategia-testing).
 
 ## Test Luna v1.2 · Through source reading
 
@@ -34,6 +34,16 @@ flowchart LR
 ```
 
 Select varied samples independently of the 25-outcome checkpoint, with a separate cap of **USD 4 per batch**. Review the sources, Sol’s synthesis, the final check and the answer actually delivered. Record gaps, time and interruptions. Apply targeted corrections when needed.
+
+## Checkpoint 720 · 2026-11-30
+
+0.7.726-beta passed two targeted staging checks and was verified at 100% in standard staging and restricted beta on matching app and source-service images. The checks covered a combined AIFA and legislation question and retrieval of a primary clinical study report. The environments use separate account stores.
+
+Work since the exceptional 0.7.680 update has extended AIFA leaflet and product-information reading and pack binding, retrieval of the relevant Normattiva article and version, and retrieval of primary clinical studies. Test Luna receipts distinguish references presented, sources read again and passages acquired before Sol. These observations cover the routes tested.
+
+Broader professional assessment at the counter, independent comparison and human clinical validation remain open.
+
+[Stato e trasparenza](https://sophia-pharmacy.enricogiuliano.chatgpt.site/transparency) · [Testing](https://github.com/EG2025-lab/sophia-pharmacy/blob/main/docs/TESTING.md)
 
 ## Cumulative update · 22 November 2026
 
