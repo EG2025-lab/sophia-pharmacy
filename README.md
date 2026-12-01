@@ -1,3 +1,9 @@
+## Checkpoint 740 · 2026-12-01
+
+Version 0.7.747 carries forward the qualified AIFA, targeted legislative and interface scope. Its staging check identified one AIC pack with zero model calls. Earlier campaigns passed 50 targeted checks across 25 codes and one legislative check tied to the official documents read. The restricted beta serving the counter and standard staging were checked at 100% on matching images.
+
+A relevant passage appears in the archived drafts from the targeted 0.7.746 clinical retest. The coverage check stopped delivery. Independent clinical validation remains open.
+
 ## Checkpoint 720 · 2026-11-30
 
 0.7.726-beta passed two targeted staging checks and was verified at 100% in standard staging and restricted beta on matching app and source-service images. The checks covered a combined AIFA and legislation question and retrieval of a primary clinical study report. The environments use separate account stores.
