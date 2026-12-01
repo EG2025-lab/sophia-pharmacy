@@ -1,6 +1,6 @@
 # SOPHIA · Testing in development
 
-Updated 2026-11-30. [Visual roadmap in Italian and English](https://sophia-pharmacy.enricogiuliano.chatgpt.site/roadmap#strategia-testing).
+Updated 2026-12-01. [Visual roadmap in Italian and English](https://sophia-pharmacy.enricogiuliano.chatgpt.site/roadmap#strategia-testing).
 
 ## Test Luna v1.2 · Through source reading
 
@@ -34,6 +34,12 @@ flowchart LR
 ```
 
 Select varied samples independently of the 25-outcome checkpoint, with a separate cap of **USD 4 per batch**. Review the sources, Sol’s synthesis, the final check and the answer actually delivered. Record gaps, time and interruptions. Apply targeted corrections when needed.
+
+## Checkpoint 740 · 2026-12-01
+
+Version 0.7.747 carries forward the qualified AIFA, targeted legislative and interface scope. Its staging check identified one AIC pack with zero model calls. Earlier campaigns passed 50 targeted checks across 25 codes and one legislative check tied to the official documents read. The restricted beta serving the counter and standard staging were checked at 100% on matching images.
+
+A relevant passage appears in the archived drafts from the targeted 0.7.746 clinical retest. The coverage check stopped delivery. Independent clinical validation remains open.
 
 ## Checkpoint 720 · 2026-11-30
 
