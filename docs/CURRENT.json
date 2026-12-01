@@ -1,44 +1,44 @@
 {
   "schemaVersion": 2,
-  "reviewedAt": "2026-11-30",
-  "appVersion": "0.7.726-beta",
+  "reviewedAt": "2026-12-01",
+  "appVersion": "0.7.747-beta",
   "publicAppAccess": "restricted_owner_approved",
   "appURL": null,
   "accountURL": null,
   "canonicalStatus": "https://sophia-pharmacy.enricogiuliano.chatgpt.site/transparency",
   "website": {
-    "siteVersion": 203,
-    "snapshot": "2026-11-30-r148",
+    "siteVersion": 205,
+    "snapshot": "2026-12-01-r150",
     "scoresReviewed": 16,
     "scoresChanged": 0,
     "roomStatesReviewed": 19,
     "gatesReviewed": 6,
-    "version": 203,
-    "sourceCommit": "8789ff44845a0c2af2573e1da922c9019a476119",
+    "version": 205,
+    "sourceCommit": "8490509c168437d4ddf68659396c47753c97dafc",
     "url": "https://sophia-pharmacy.enricogiuliano.chatgpt.site",
     "testingStrategyURL": "https://sophia-pharmacy.enricogiuliano.chatgpt.site/roadmap#strategia-testing",
     "gatesAdvanced": 0
   },
   "latestCandidate": {
-    "version": "0.7.726-beta",
-    "state": "Targeted qualification verified at the restricted counter."
+    "version": "0.7.747-beta",
+    "state": "Targeted AIFA, legislation and interface qualification verified at the restricted counter."
   },
   "qualification": {
-    "scope": "Targeted qualification and matching images at 100% counter traffic.",
+    "scope": "Targeted AIFA, legislation and interface scope with matching images at 100% counter traffic.",
     "technicalDeploymentChecks": "passed",
-    "version": "0.7.726-beta",
+    "version": "0.7.747-beta",
     "matchingImagesAtDeployment": true,
     "functionalQualificationPassed": true,
-    "latestFunctionallyQualifiedVersion": "0.7.726-beta",
+    "latestFunctionallyQualifiedVersion": "0.7.747-beta",
     "clinicalValidation": false
   },
   "lastRealBattery": {
-    "version": "0.7.726-beta",
+    "version": "0.7.747-beta",
     "environment": "standard_staging",
-    "requests": 2,
+    "requests": 1,
     "state": "passed",
-    "deliveredAnswers": 2,
-    "scope": "Targeted mixed AIFA–legislation question and retrieval of a primary clinical study report."
+    "deliveredAnswers": 1,
+    "scope": "Exact AIC pack identity verified live, with zero model calls."
   },
   "model": {
     "routing": "Luna interprets the question and routes retrieval. Sol drafts and performs a final review when needed.",
@@ -81,7 +81,7 @@
     "independentSecondMemberInstallVerified": false
   },
   "monitoring": {
-    "currentBeta": "0.7.726-beta",
+    "currentBeta": "0.7.747-beta",
     "boundToActualBeta": false,
     "bindingState": "Autonomous monitoring has not been requalified for this revision.",
     "currentReport": null,
@@ -112,14 +112,14 @@
     "reconstructed": false
   },
   "historyPolicy": "Earlier CURRENT snapshots and reports remain in Git history; no retroactive sealed-report edits.",
-  "previousPointerCommit": "18ccb67cbc5dfe34b28610975fd332ff63c74c03",
+  "previousPointerCommit": "5dd931c9f1d712ff4d6bcda6614f3b07d7b1edb8",
   "latestVersionBattery": {
-    "version": "0.7.726-beta",
+    "version": "0.7.747-beta",
     "environment": "standard_staging",
-    "requests": 2,
+    "requests": 1,
     "state": "passed",
-    "deliveredAnswers": 2,
-    "scope": "Targeted mixed AIFA–legislation question and retrieval of a primary clinical study report.",
+    "deliveredAnswers": 1,
+    "scope": "Exact AIC pack identity verified live, with zero model calls.",
     "counterTrafficVerified": true,
     "functionalQualificationPassed": true
   },
@@ -292,12 +292,12 @@
   },
   "environments": {
     "restrictedBeta": {
-      "version": "0.7.726-beta",
+      "version": "0.7.747-beta",
       "trafficPercent": 100,
       "qualification": "scoped_technical_qualification"
     },
     "standardStaging": {
-      "version": "0.7.726-beta",
+      "version": "0.7.747-beta",
       "trafficPercent": 100,
       "asObserved": "at publication readback"
     },
@@ -310,12 +310,12 @@
       "status": "historical_retired"
     },
     "latestCheckedEndToEndSample": {
-      "version": "0.7.726-beta",
+      "version": "0.7.747-beta",
       "environment": "standard_staging",
-      "requests": 2,
+      "requests": 1,
       "state": "passed",
-      "deliveredAnswers": 2,
-      "scope": "Targeted mixed AIFA–legislation question and retrieval of a primary clinical study report."
+      "deliveredAnswers": 1,
+      "scope": "Exact AIC pack identity verified live, with zero model calls."
     }
   },
   "testing": {
@@ -386,18 +386,18 @@
     }
   },
   "previousBetaQualification": {
-    "scope": "100% counter traffic, with matching app and source-service images at deployment; functional check failed.",
+    "scope": "Targeted qualification and matching images at 100% counter traffic.",
     "technicalDeploymentChecks": "passed",
-    "version": "0.7.680-beta",
+    "version": "0.7.726-beta",
     "matchingImagesAtDeployment": true,
-    "functionalQualificationPassed": false,
-    "latestFunctionallyQualifiedVersion": "0.7.655-beta",
+    "functionalQualificationPassed": true,
+    "latestFunctionallyQualifiedVersion": "0.7.726-beta",
     "clinicalValidation": false
   },
   "releaseCadence": {
     "regularEveryVersions": 20,
-    "publicationCheckpoint": "0.7.720",
-    "nextRegularVersion": "0.7.740",
+    "publicationCheckpoint": "0.7.740",
+    "nextRegularVersion": "0.7.760",
     "channels": [
       "GitHub",
       "public site"
@@ -408,7 +408,8 @@
       "0.7.660",
       "0.7.680",
       "0.7.700",
-      "0.7.720"
+      "0.7.720",
+      "0.7.740"
     ]
   },
   "access": {
@@ -417,7 +418,7 @@
     "specialGuest": "owner_invitation_without_pec",
     "firstRealGuestSignIn": "open"
   },
-  "previousPointerBlob": "af27f255cde70a5d2d2183384b940d4bf4eea269",
+  "previousPointerBlob": "fb47f2f1003d228c7483e8500a56b77c1cd04d89",
   "lastBroadBattery": {
     "version": "0.7.598-beta",
     "environment": "standard_staging",
@@ -561,11 +562,11 @@
     }
   },
   "clinicalObservation": {
-    "scope": "Targeted staging check of a primary clinical report",
+    "scope": "Targeted institutional document retest",
     "versions": [
-      "0.7.726-beta"
+      "0.7.746-beta"
     ],
-    "limits": "Broader professional and clinical assessment remains open.",
+    "limits": "A relevant passage appears in the archived drafts from the targeted 0.7.746 clinical retest. The coverage check stopped delivery. Independent clinical validation remains open.",
     "clinicalValidation": false
   },
   "historicalCheckpoint620": {
@@ -637,14 +638,14 @@
     }
   },
   "cumulativeReview": {
-    "fromPublished": "0.7.680-beta",
+    "fromPublished": "0.7.726-beta",
     "confirmedQualifiedCounterPromotions": [
-      "0.7.726-beta"
+      "0.7.747-beta"
     ],
-    "mostRecentFunctionallyQualifiedVersion": "0.7.726-beta",
+    "mostRecentFunctionallyQualifiedVersion": "0.7.747-beta",
     "summary": {
-      "it": "Dall’aggiornamento straordinario della 0.7.680 il lavoro ha esteso la lettura degli stampati AIFA legati alla confezione, la ricerca dell’articolo pertinente e della versione richiesta in Normattiva, e il recupero degli studi primari. Le ricevute di Test Luna distinguono i riferimenti presentati, le fonti rilette e i passaggi acquisiti prima di Sol. Questi riscontri riguardano i percorsi provati.",
-      "en": "Work since the exceptional 0.7.680 update has extended AIFA leaflet and product-information reading and pack binding, retrieval of the relevant Normattiva article and version, and retrieval of primary clinical studies. Test Luna receipts distinguish references presented, sources read again and passages acquired before Sol. These observations cover the routes tested."
+      "it": "La 0.7.747 riprende il perimetro qualificato AIFA, Normativa mirata e interfaccia. La nuova prova in staging ha identificato una confezione AIC senza chiamate ai modelli. Nelle campagne precedenti erano riuscite 50 prove mirate su 25 codici e una prova normativa con lettura degli atti. Nelle bozze della riprova clinica mirata della 0.7.746 compare un passaggio pertinente. Il controllo di copertura ha fermato la consegna. La validazione clinica indipendente resta aperta.",
+      "en": "Version 0.7.747 carries forward the qualified AIFA, targeted legislative and interface scope. Its staging check identified one AIC pack with zero model calls. Earlier campaigns passed 50 targeted checks across 25 codes and one legislative check tied to the official documents read. A relevant passage appears in the archived drafts from the targeted 0.7.746 clinical retest. The coverage check stopped delivery. Independent clinical validation remains open."
     },
     "publicationType": "regular"
   },
