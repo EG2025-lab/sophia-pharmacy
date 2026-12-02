@@ -1,6 +1,14 @@
 # SOPHIA · Testing in development
 
-Updated 2026-12-01. [Visual roadmap in Italian and English](https://sophia-pharmacy.enricogiuliano.chatgpt.site/roadmap#strategia-testing).
+Updated 2026-12-02. [Visual roadmap in Italian and English](https://sophia-pharmacy.enricogiuliano.chatgpt.site/roadmap#strategia-testing).
+
+## Checkpoint 760 · 2026-12-02
+
+Since 0.7.747, a documentary check of 1,000 codes found 990 direct matches in the AIFA database and ten identities in a dated official catalogue. Ordinary staging chats cover 11 of the 50 planned packs across versions 0.7.759, 0.7.762 and 0.7.763, with ten correct results and one partial result. A replay of the partial result on 0.7.764 verified the reimbursement field against the AIFA source for the exact pack.
+
+The records cover eight of ten questions in the web batch and five of ten questions in the legislative batch. One web replay on 0.7.764 verified packs and commercial identifiers. Two prescription-formality replays, observed on 0.7.761 and 0.7.763 respectively, passed review of the individual answers. Replays are recorded separately from distinct batch questions.
+
+The full test on 0.7.756 delivered seven staging answers, of which three were correct, two partial and two insufficient. In the 0.7.760 Luna 1.2 batch, three of four requests met the criteria before composition. In the mixed case, the AIFA pack matched and the clinical route retrieved a study with a similar acronym. The beta passed targeted functional qualification. Broader professional assessment and independent clinical validation remain open.
 
 ## Test Luna v1.2 · Through source reading
 
